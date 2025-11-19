@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>秋洋洋的博客</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Noto+Serif+SC:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo-area">
+        <div class="logo">秋洋洋的博客</div>
+        <p class="tagline">以穆夏式的线条收藏秋日灵感与代码诗意</p>
+      </div>
+      <nav>
+        <a href="#latest">最新</a>
+        <a href="#topics">主题</a>
+        <a href="#journal">工作日记</a>
+        <a href="#about">关于</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="badge">秋日策展</p>
+          <h1>在流线与花藤之间记录我的创作与代码</h1>
+          <p>
+            从前端试验到生活手记，我把灵感织入柔和的色块与金色线条里，让博客像穆夏的海报一样优雅展开。
+          </p>
+          <button class="primary">开启旅程</button>
+        </div>
+      </section>
+
+      <section class="filters" id="topics">
+        <input id="search" type="search" placeholder="搜索文章或标签…" />
+        <div class="tags" id="tag-filter"></div>
+      </section>
+
+      <section id="latest" class="post-grid">
+        <!-- Posts rendered by app.js -->
+      </section>
+
+      <section id="journal" class="work-journal">
+        <div class="section-heading">
+          <p class="badge">每日花藤</p>
+          <h2>工作日记</h2>
+          <p>记录那些不成文章的瞬间，像素点里的日常与灵感。</p>
+        </div>
+        <div class="journal-list" id="journal-list"></div>
+      </section>
+
+      <section id="about" class="about">
+        <h2>关于秋洋洋的创作</h2>
+        <p>
+          我想让这个空间像一张穆夏的插画：细腻、温柔又带着秩序感。这里可以找到：
+        </p>
+        <ul>
+          <li>清晰的前端与设计实践，结合手绘式说明与简洁代码。</li>
+          <li>数字生活方式、写作节奏与灵感收藏的持续记录。</li>
+          <li>开放的创作计划，欢迎留言或私信交换灵感。</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> 秋洋洋的博客 · Art Nouveau in Code</p>
+    </footer>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
